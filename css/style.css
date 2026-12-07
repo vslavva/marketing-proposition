@@ -726,7 +726,7 @@ footer {
 
     .photo {
 
-        max-width: 340px;
+        max-width: 96%;
         margin: 0 auto;
         order: -1
     }
