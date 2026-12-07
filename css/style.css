@@ -1241,10 +1241,7 @@ body.lock {
         grid-template-columns: 1fr 1fr
     }
 
-    .photo {
-        max-width: none
-    }
-}
+  
 
 .stage img {
     height: auto;
@@ -1271,10 +1268,7 @@ body {
         grid-template-columns: 1fr
     }
 
-    .photo {
-        max-width: 300px
-    }
-}
+  
 
 .c1 {
     left: 10px
