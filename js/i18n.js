@@ -3,7 +3,7 @@
 "use strict";
 var EN={
  "Фінальна вартість узгоджується перед початком співпраці.": "The final cost is agreed upon before we begin working together.",
- "Індивідуальний розрахунок залежно від обсягу робіт, цілей проєкту та необхідного комплексу послуг.": "A customized quote based on the scope of work, project objectives, and the required range of services.",
+ "Індивідуальний розрахунок залежно від обсягу робіт, цілей проекту та необхідного комплексу послуг.": "A customized quote based on the scope of work, project objectives, and the required range of services.",
  "Вартість": "Cost",
  "Переваги": "Benefits",
  "Процес": "Process",
